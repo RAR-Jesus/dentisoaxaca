@@ -50,23 +50,32 @@
 
     <!-- Topbar Start -->
     <div class="container-fluid bg-light ps-5 pe-0 d-none d-lg-block">
-        <div class="row gx-0">
-            <div class="col-md-6 text-center text-lg-start mb-2 mb-lg-0">
-                <div class="d-inline-flex align-items-center">
-                    <small class="py-2"><i class="far fa-clock text-primary me-2"></i>Opening Hours: Mon - Tues : 6.00 am - 10.00 pm, Sunday Closed </small>
-                </div>
-            </div>
-            <div class="col-md-6 text-center text-lg-end">
-                <div class="position-relative d-inline-flex align-items-center bg-primary text-white top-shape px-5">
-                    <div class="me-3 pe-3 border-end py-2">
-                        <p class="m-0"><i class="fa fa-envelope-open me-2"></i>info@example.com</p>
-                    </div>
-                    <div class="py-2">
-                        <p class="m-0"><i class="fa fa-phone-alt me-2"></i>+012 345 6789</p>
-                    </div>
-                </div>
-            </div>
+      <div class="row gx-0">
+        <div class="col-md-6 text-center text-lg-start mb-2 mb-lg-0">
+          <div class="d-inline-flex align-items-center">
+            <small class="py-2"
+              ><i class="far fa-clock text-primary me-2"></i>Horario de
+              apertura: Lunes a martes: 8:00 a 14:00 horas, domingo cerrado
+            </small>
+          </div>
         </div>
+        <div class="col-md-6 text-center text-lg-end">
+          <div
+            class="position-relative d-inline-flex align-items-center bg-primary text-white top-shape px-5"
+          >
+            <div class="me-3 pe-3 border-end py-2">
+              <p class="m-0">
+                <i class="fa fa-envelope-open me-2"></i>gomezagr@hotmail.com
+              </p>
+            </div>
+            <div class="py-2">
+              <p class="m-0">
+                <i class="fa fa-phone-alt me-2"></i>+52 951 516 4959
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
     <!-- Topbar End -->
 
@@ -159,7 +168,7 @@
 
 
     <!-- Appointment Start -->
-    <div class="container-fluid bg-primary bg-appointment mb-5 wow fadeInUp" data-wow-delay="0.1s" style="margin-top: 90px;">
+    <!-- <div class="container-fluid bg-primary bg-appointment mb-5 wow fadeInUp" data-wow-delay="0.1s" style="margin-top: 90px;">
         <div class="container">
             <div class="row gx-5">
                 <div class="col-lg-6 py-5">
@@ -185,8 +194,6 @@
                                     <select class="form-select bg-light border-0" style="height: 55px;">
                                         <option selected>Seleccionar Doctor</option>
                                         <option value="1">Dr. Angel Gomez Reyes</option>
-                                        <!-- <option value="2">Doctor 2</option>
-                                        <option value="3">Doctor 3</option> -->
                                     </select>
                                 </div>
                                 <div class="col-12 col-sm-6">
@@ -218,7 +225,84 @@
                 </div>
             </div>
         </div>
+    </div> -->
+        <div class="container-fluid bg-primary bg-appointment mb-5 wow fadeInUp" data-wow-delay="0.1s" style="margin-top: 90px;">
+    <div class="container">
+        <div class="row gx-5">
+            <div class="col-lg-6 py-5">
+                <div class="py-5">
+                    <h1 class="display-5 text-white mb-4">¡AGENDA YA TU CITA!</h1>
+                    <p class="text-white mb-0">
+                        La Clínica Dental está especializada para realizar Odontología de alta calidad atendiéndoles de una manera amable y responsable. Contamos con scanner intraoral para las impresiones bucales para evitar molestias que en algunos casos causan náuseas en el paciente.
+                    </p>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="appointment-form h-100 d-flex flex-column justify-content-center text-center p-5 wow zoomIn" data-wow-delay="0.6s">
+                    <h3 class="text-white mb-4">Solicita tu consulta</h3>
+
+                    <form id="appointmentForm" action="https://formsubmit.co/ajax/gomezrarm@gmail.com" method="POST">
+                        <!-- Configuración de FormSubmit -->
+                        <input type="hidden" name="_subject" value="Nueva solicitud de cita - Clínica Dental">
+                        <input type="hidden" name="_template" value="table">
+                        <input type="hidden" name="_captcha" value="false">
+
+                        <div class="row g-3">
+                            <div class="col-12 col-sm-6">
+                                <select id="servicio" name="Servicio" class="form-select bg-light border-0" style="height: 55px;" required>
+                                    <option value="" selected disabled>Selecciona un Servicio</option>
+                                    <option value="Consulta y valoración">Consulta y valoración</option>
+                                    <option value="Limpieza dental">Limpieza dental</option>
+                                    <option value="Escáner intraoral">Impresión con escáner intraoral</option>
+                                </select>
+                            </div>
+                            <div class="col-12 col-sm-6">
+                                <select id="doctor" name="Doctor" class="form-select bg-light border-0" style="height: 55px;" required>
+                                    <option value="" selected disabled>Seleccionar Doctor</option>
+                                    <option value="Dr. Angel Gomez Reyes">Dr. Angel Gomez Reyes</option>
+                                </select>
+                            </div>
+                            <div class="col-12 col-sm-6">
+                                <input id="nombre" type="text" name="Nombre" class="form-control bg-light border-0" placeholder="Tu Nombre" style="height: 55px;" required>
+                            </div>
+                            <div class="col-12 col-sm-6">
+                                <input id="telefono" type="tel" name="Telefono" class="form-control bg-light border-0" placeholder="Tu Teléfono / WhatsApp" style="height: 55px;" required>
+                            </div>
+                            <div class="col-12">
+                                <input id="correo" type="email" name="Correo" class="form-control bg-light border-0" placeholder="Tu Correo Electrónico" style="height: 55px;" required>
+                            </div>
+                            <div class="col-12 col-sm-6">
+                                <div class="date" id="date1" data-target-input="nearest">
+                                    <input id="fecha" type="text" name="Fecha"
+                                        class="form-control bg-light border-0 datetimepicker-input"
+                                        placeholder="Fecha de la cita" data-target="#date1" data-toggle="datetimepicker" style="height: 55px;" required>
+                                </div>
+                            </div>
+                            <div class="col-12 col-sm-6">
+                                <div class="time" id="time1" data-target-input="nearest">
+                                    <input id="hora" type="text" name="Hora"
+                                        class="form-control bg-light border-0 datetimepicker-input"
+                                        placeholder="Hora de la cita" data-target="#time1" data-toggle="datetimepicker" style="height: 55px;" required>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <button id="submitBtn" class="btn btn-dark w-100 py-3" type="submit">Solicitar Cita por Correo</button>
+                            </div>
+                            <div class="col-12">
+                                <button id="whatsappBtn" class="btn btn-success w-100 py-3" type="button">
+                                    Agendar por WhatsApp
+                                </button>
+                            </div>
+                            <div class="col-12">
+                                <div id="formStatus" class="text-white fw-bold mt-2"></div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
     </div>
+</div>
     <!-- Appointment End -->
     
 
@@ -316,6 +400,8 @@
 
     <!-- Template Javascript -->
     <script src="js/main.js"></script>
+    <!-- Tu archivo JavaScript externo -->
+    <script src="js/appointment.js"></script>
 </body>
 
 </html>
